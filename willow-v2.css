@@ -4223,3 +4223,73 @@ body {
   text-wrap: wrap;
   margin: 0 0 18px;
 }
+
+/* ============================================
+   FAQ — cream section between Reviews and Visit (Dec 2026)
+   ============================================ */
+.faq {
+  padding-block: var(--pad-s);
+  background: #f3efe6;
+  color: #16110d;
+  border-top: 1px solid rgba(20,15,10,0.08);
+}
+.faq .eyebrow { color: var(--accent-text-light); }
+.faq .eyebrow::before { background: var(--accent-text-light); }
+.faq .section-title { color: #16110d; line-height: 0.98; }
+.faq .accent { color: var(--accent-text-light); }
+.faq .section-head { margin-bottom: clamp(36px, 4vw, 52px); }
+.faq-list {
+  max-width: 880px;
+  border-top: 1px solid rgba(20,15,10,0.14);
+}
+.faq-item { border-bottom: 1px solid rgba(20,15,10,0.14); }
+.faq-item summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 22px 0;
+  cursor: pointer;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.faq-q {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: clamp(17px, 1.5vw, 19px);
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  line-height: 1.35;
+  color: #16110d;
+}
+.faq-icon {
+  position: relative;
+  flex-shrink: 0;
+  width: 14px;
+  height: 14px;
+}
+.faq-icon::before,
+.faq-icon::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 6px;
+  width: 14px;
+  height: 2px;
+  background: var(--accent);
+  transition: transform 0.25s ease;
+}
+.faq-icon::after { transform: rotate(90deg); }
+.faq-item[open] .faq-icon::after { transform: rotate(0deg); }
+.faq-a {
+  padding: 0 48px 24px 0;
+  font-family: var(--font-ui);
+  font-size: 16px;
+  line-height: 1.65;
+  color: rgba(22,17,13,0.78);
+}
+.faq-a p { margin: 0; max-width: 680px; }
+@media (max-width: 600px) {
+  .faq-a { padding-right: 0; }
+}
