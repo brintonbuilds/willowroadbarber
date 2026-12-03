@@ -912,35 +912,35 @@
       <h2 class="section-title" id="faq-heading"><span class="eyebrow">Guelph Barber Shop FAQ</span> Before You <span class="accent">Walk In.</span></h2>
     </div>
     <div class="faq-list reveal-up reveal-delay-1">
-      <details class="faq-item" open>
+      <details class="faq-item" name="faq" open>
         <summary><h3 class="faq-q">Do I need an appointment?</h3><span class="faq-icon" aria-hidden="true"></span></summary>
         <div class="faq-a"><p>No. Willow Road is a walk-in barber shop. There's no booking system and no waitlist app, so just come in any time we're open and grab a seat.</p></div>
       </details>
-      <details class="faq-item">
+      <details class="faq-item" name="faq">
         <summary><h3 class="faq-q">What are your hours?</h3><span class="faq-icon" aria-hidden="true"></span></summary>
         <div class="faq-a"><p>Tuesday to Friday, 8 am to 6 pm, and Saturday, 8 am to 3 pm. We're closed Sunday and Monday.</p></div>
       </details>
-      <details class="faq-item">
+      <details class="faq-item" name="faq">
         <summary><h3 class="faq-q">Do you take debit or credit cards?</h3><span class="faq-icon" aria-hidden="true"></span></summary>
         <div class="faq-a"><p>We're cash only. There's an ATM at the Short Stop, two doors down from the shop.</p></div>
       </details>
-      <details class="faq-item">
+      <details class="faq-item" name="faq">
         <summary><h3 class="faq-q">Is there parking?</h3><span class="faq-icon" aria-hidden="true"></span></summary>
         <div class="faq-a"><p>Yes, there's ample parking right at the shop at 59 Willow Road.</p></div>
       </details>
-      <details class="faq-item">
+      <details class="faq-item" name="faq">
         <summary><h3 class="faq-q">How much is a haircut?</h3><span class="faq-icon" aria-hidden="true"></span></summary>
         <div class="faq-a"><p>A regular cut is $35. Beard trims are $20, and full beard shaves and straight-razor shaves are $25.</p></div>
       </details>
-      <details class="faq-item">
+      <details class="faq-item" name="faq">
         <summary><h3 class="faq-q">Do you cut kids' hair?</h3><span class="faq-icon" aria-hidden="true"></span></summary>
         <div class="faq-a"><p>Yes. Children's cuts (12 and under) are $25, from fades and tapers to mullets and hair designs.</p></div>
       </details>
-      <details class="faq-item">
+      <details class="faq-item" name="faq">
         <summary><h3 class="faq-q">Do you have senior pricing?</h3><span class="faq-icon" aria-hidden="true"></span></summary>
         <div class="faq-a"><p>Yes. Senior cuts are $30 and senior beard trims are $15.</p></div>
       </details>
-      <details class="faq-item">
+      <details class="faq-item" name="faq">
         <summary><h3 class="faq-q">Where is the shop?</h3><span class="faq-icon" aria-hidden="true"></span></summary>
         <div class="faq-a"><p>59 Willow Road, in Guelph's west end. The shop was formerly known as Carlos Barber Shop and has been on this street since the 1960s.</p></div>
       </details>
@@ -1230,6 +1230,18 @@
         }
       });
     }
+
+    // ── FAQ: one question open at a time ──────────────────────
+    // (name="faq" does this natively in current browsers; this covers older ones)
+    var faqItems = document.querySelectorAll('.faq-item');
+    faqItems.forEach(function (item) {
+      item.addEventListener('toggle', function () {
+        if (!item.open) return;
+        faqItems.forEach(function (other) {
+          if (other !== item && other.open) other.open = false;
+        });
+      });
+    });
 
     // ── Active-nav highlighting ───────────────────────────────
     var sections = document.querySelectorAll('main section[id]');
