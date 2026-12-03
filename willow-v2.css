@@ -4208,3 +4208,18 @@ body {
   .hero .hero-quote { order: 5; }
   .hero-actions { order: 6; }
 }
+
+/* ============================================
+   SEO — eyebrow labels moved inside their headings (Dec 2026)
+   Keeps the same look; the keyword label now counts as heading text.
+   ============================================ */
+.hero-heading > .hero-eyebrow { line-height: 1.65; }
+.section-title:has(> .eyebrow),
+.visit-heading:has(> .eyebrow) { margin-top: 0; }
+.section-title > .eyebrow,
+.visit-heading > .eyebrow {
+  line-height: 1.65;
+  font-style: normal;
+  text-wrap: wrap;
+  margin: 0 0 18px;
+}
