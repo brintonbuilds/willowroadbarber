@@ -4293,3 +4293,90 @@ body {
 @media (max-width: 600px) {
   .faq-a { padding-right: 0; }
 }
+
+/* ======================================================
+   WALK-IN PAGE (/walk-in-barber-guelph/)
+   ====================================================== */
+.hero--page { min-height: 82svh; min-height: 82vh; }
+@media (max-width: 900px) { .hero--page { min-height: 92svh; } }
+.header-nav a[aria-current="page"] { color: var(--fg); }
+
+.walkin-lede {
+  max-width: 720px;
+  margin: 0 0 48px;
+  font-size: 17px;
+  line-height: 1.7;
+  color: #3a332c;
+}
+.walkin-steps {
+  list-style: none;
+  margin: 0 0 72px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  border-top: 1px solid rgba(20,15,10,0.12);
+}
+.walkin-step {
+  padding: 28px 28px 8px 0;
+  color: #3a332c;
+  font-size: 15px;
+  line-height: 1.65;
+}
+.walkin-step + .walkin-step { padding-left: 28px; border-left: 1px solid rgba(20,15,10,0.12); }
+.walkin-step-num {
+  display: block;
+  font-family: var(--font-display, 'Big Shoulders Display', sans-serif);
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: var(--accent-text-light);
+  margin-bottom: 10px;
+}
+.walkin-step-title {
+  font-family: var(--font-display, 'Big Shoulders Display', sans-serif);
+  font-size: 30px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  line-height: 1;
+  color: #0c0a08;
+  margin: 0 0 12px;
+}
+.walkin-step p { margin: 0; }
+.walkin-subhead {
+  font-family: var(--font-display, 'Big Shoulders Display', sans-serif);
+  font-size: clamp(26px, 3.2vw, 36px);
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #0c0a08;
+  margin: 0 0 28px;
+}
+.walkin-reviews { padding-top: clamp(64px, 9vw, 110px); padding-bottom: clamp(64px, 9vw, 110px); }
+.visit-more {
+  display: inline-block;
+  margin-left: 4px;
+  color: var(--accent-text-light);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.faq-a a { color: var(--accent-text-light); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+
+@media (max-width: 760px) {
+  .walkin-steps { grid-template-columns: 1fr; margin-bottom: 56px; }
+  .walkin-step { padding: 22px 0 18px; }
+  .walkin-step + .walkin-step { padding-left: 0; border-left: 0; border-top: 1px solid rgba(20,15,10,0.12); }
+}
+.hero--page .hero-text { max-width: 720px; }
+.hero--page .hero-line { white-space: nowrap; }
+/* walk-in page: 2x2 "Before You Walk In" grid */
+.services .walkin-note-grid .services-note-item:nth-child(odd) { padding-left: 0; border-left: 0; }
+.services .walkin-note-grid .services-note-item:nth-child(even) { padding-left: 40px; border-left: 1px solid rgba(20,15,10,0.12); }
+.services .walkin-note-grid .services-note-item:nth-child(n+3) { border-top: 1px solid rgba(20,15,10,0.12); }
+.services .walkin-note-grid .services-note-value { font-size: clamp(30px, 2.8vw, 40px); }
+@media (max-width: 640px) {
+  .services .walkin-note-grid { grid-template-columns: 1fr; }
+  .services .walkin-note-grid .services-note-item:nth-child(n) { padding: 22px 0; border-left: 0; }
+  .services .walkin-note-grid .services-note-item:nth-child(n+2) { border-top: 1px solid rgba(20,15,10,0.12); }
+}

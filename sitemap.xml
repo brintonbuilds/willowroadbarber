@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://willowroadbarber.ca/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -63,5 +63,11 @@
       <image:loc>https://willowroadbarber.ca/images/kids-textured-mullet-hair-design-guelph.webp</image:loc>
       <image:caption>Kids' textured mullet haircut with hair design at Willow Road Barber Shop, Guelph</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://willowroadbarber.ca/walk-in-barber-guelph/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
