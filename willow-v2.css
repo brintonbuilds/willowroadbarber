@@ -4344,15 +4344,6 @@ body {
   margin: 0 0 12px;
 }
 .walkin-step p { margin: 0; }
-.walkin-subhead {
-  font-family: var(--font-display, 'Big Shoulders Display', sans-serif);
-  font-size: clamp(26px, 3.2vw, 36px);
-  font-weight: 800;
-  text-transform: uppercase;
-  color: #0c0a08;
-  margin: 0 0 28px;
-}
-.walkin-reviews { padding-top: clamp(64px, 9vw, 110px); padding-bottom: clamp(64px, 9vw, 110px); }
 .visit-more {
   display: inline-block;
   margin-left: 4px;
@@ -4379,4 +4370,107 @@ body {
   .services .walkin-note-grid { grid-template-columns: 1fr; }
   .services .walkin-note-grid .services-note-item:nth-child(n) { padding: 22px 0; border-left: 0; }
   .services .walkin-note-grid .services-note-item:nth-child(n+2) { border-top: 1px solid rgba(20,15,10,0.12); }
+}
+
+/* walk-in page: when to walk in (dark band) */
+.walkin-when {
+  background: var(--bg);
+  color: var(--fg);
+  padding: clamp(72px, 10vw, 128px) 0;
+}
+.walkin-when-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: clamp(40px, 6vw, 96px);
+  align-items: start;
+}
+.walkin-when .section-title { margin-bottom: 40px; }
+.walkin-times {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: 0 0 36px;
+  border-top: 1px solid rgba(255,255,255,0.12);
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+.walkin-time { padding: 24px 24px 24px 0; }
+.walkin-time + .walkin-time { padding-left: 24px; border-left: 1px solid rgba(255,255,255,0.12); }
+.walkin-time dt {
+  font-family: var(--font-button);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent-text);
+  margin-bottom: 10px;
+}
+.walkin-time dd {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(28px, 3vw, 40px);
+  font-weight: 800;
+  text-transform: uppercase;
+  line-height: 1;
+}
+.walkin-when-copy { max-width: 560px; font-size: 17px; line-height: 1.7; color: var(--fg-dim); margin: 0 0 28px; }
+.walkin-when-copy strong { color: var(--fg); }
+.walkin-rating {
+  font-family: var(--font-button);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--fg);
+  border-bottom: 1px solid var(--accent);
+  padding-bottom: 4px;
+}
+.walkin-hours-card {
+  background: var(--bg-3);
+  border: 1px solid rgba(255,255,255,0.10);
+  border-top: 2px solid var(--accent);
+  padding: 32px;
+}
+.walkin-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 22px;
+  font-family: var(--font-button);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.walkin-status-dot { width: 8px; height: 8px; border-radius: 50%; background: #8a817a; }
+.walkin-status.is-open .walkin-status-dot { background: #4cc26a; box-shadow: 0 0 0 4px rgba(76,194,106,0.18); }
+.walkin-hours-title {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin: 0 0 14px;
+}
+.walkin-hours { width: 100%; border-collapse: collapse; margin-bottom: 22px; }
+.walkin-hours th, .walkin-hours td {
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--fg-dim);
+  text-align: left;
+}
+.walkin-hours td { text-align: right; }
+.walkin-hours tr.is-today th, .walkin-hours tr.is-today td { color: var(--fg); font-weight: 700; }
+.walkin-address { margin: 0 0 20px; font-size: 15px; color: var(--fg-dim); }
+.walkin-dir { width: 100%; justify-content: center; }
+.walkin-faq-more { max-width: 880px; margin: 28px auto 0; font-size: 16px; color: #3a332c; }
+.walkin-faq-more a, .walkin-note-grid .services-note-copy a {
+  color: var(--accent-text-light); font-weight: 600; text-decoration: underline; text-underline-offset: 3px;
+}
+@media (max-width: 900px) {
+  .walkin-when-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .walkin-hours-card { padding: 24px 20px; }
+  .walkin-time { padding-right: 12px; }
+  .walkin-time + .walkin-time { padding-left: 16px; }
 }
